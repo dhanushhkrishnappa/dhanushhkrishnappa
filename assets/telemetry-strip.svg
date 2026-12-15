@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 94" width="960" height="94" role="img" aria-label="Engineering Telemetry: Discipline, Interests, Building, Approach">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="90" rx="12" fill="#0B1220" stroke="#1E293B" stroke-width="1.4"/>
+
+  <!-- Column Dividers -->
+  <line x1="240" y1="18" x2="240" y2="76" stroke="#1E293B" stroke-width="1"/>
+  <line x1="480" y1="18" x2="480" y2="76" stroke="#1E293B" stroke-width="1"/>
+  <line x1="720" y1="18" x2="720" y2="76" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Cell 1: DISCIPLINE -->
+  <g>
+    <rect x="104" y="18" width="32" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="120" y="36" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#64748B">DISCIPLINE</text>
+    <text x="120" y="63" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" letter-spacing="0.5" fill="#F8FAFC">COMPUTER SCIENCE</text>
+  </g>
+
+  <!-- Cell 2: INTERESTS -->
+  <g>
+    <rect x="344" y="18" width="32" height="3" rx="1.5" fill="#67E8F9"/>
+    <text x="360" y="36" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#64748B">INTERESTS</text>
+    <text x="360" y="63" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" letter-spacing="0.5" fill="#67E8F9">AI · BACKEND · SYSTEMS</text>
+  </g>
+
+  <!-- Cell 3: BUILDING -->
+  <g>
+    <rect x="584" y="18" width="32" height="3" rx="1.5" fill="#10B981"/>
+    <text x="600" y="36" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#64748B">BUILDING</text>
+    <circle cx="556" cy="58" r="3.5" fill="#10B981"/>
+    <text x="606" y="63" text-anchor="middle" class="mono" font-size="14" font-weight="700" letter-spacing="1" fill="#6EE7B7">CERTIFY</text>
+  </g>
+
+  <!-- Cell 4: APPROACH -->
+  <g>
+    <rect x="824" y="18" width="32" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="840" y="36" text-anchor="middle" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#64748B">APPROACH</text>
+    <text x="840" y="63" text-anchor="middle" class="mono" font-size="13" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">THINK → BUILD → VERIFY</text>
+  </g>
+</svg>

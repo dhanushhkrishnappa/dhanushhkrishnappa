@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" role="img" aria-label="Technical stack across Languages, Frontend, Backend, Databases, AI/ML, Systems/Infrastructure, and Distributed/Security">
+  <defs>
+    <pattern id="stackGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0F172A" stroke-width="0.9"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="412" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="3" y="3" width="954" height="410" rx="13" fill="url(#stackGrid)"/>
+
+  <!-- Header -->
+  <text x="26" y="28" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#64748B">TECHNOLOGY &amp; SYSTEMS MATRIX</text>
+  <text x="934" y="28" text-anchor="end" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="#38BDF8">7 DOMAINS · DEPTH OVER BREADTH</text>
+  <line x1="24" y1="38" x2="936" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Row 1: Languages -->
+  <g transform="translate(24, 52)">
+    <rect width="912" height="42" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="8" width="3.5" height="26" rx="1.75" fill="#38BDF8"/>
+    <text x="18" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="0.6" fill="#94A3B8">LANGUAGES</text>
+    <line x1="226" y1="9" x2="226" y2="33" stroke="#1E293B"/>
+
+    <g transform="translate(242, 8)">
+      <rect width="94" height="26" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="47" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">TypeScript</text>
+    </g>
+    <g transform="translate(346, 8)">
+      <rect width="94" height="26" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="47" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">JavaScript</text>
+    </g>
+    <g transform="translate(450, 8)">
+      <rect width="68" height="26" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="34" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Python</text>
+    </g>
+    <g transform="translate(528, 8)">
+      <rect width="54" height="26" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="27" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Java</text>
+    </g>
+    <g transform="translate(592, 8)">
+      <rect width="38" height="26" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="19" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">C</text>
+    </g>
+    <g transform="translate(640, 8)">
+      <rect width="48" height="26" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="24" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">SQL</text>
+    </g>
+  </g>
+
+  <!-- Row 2: Frontend -->
+  <g transform="translate(24, 102)">
+    <rect width="912" height="42" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="8" width="3.5" height="26" rx="1.75" fill="#67E8F9"/>
+    <text x="18" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="0.6" fill="#94A3B8">FRONTEND</text>
+    <line x1="226" y1="9" x2="226" y2="33" stroke="#1E293B"/>
+
+    <g transform="translate(242, 8)">
+      <rect width="64" height="26" rx="6" fill="#0F172A" stroke="#67E8F9" stroke-opacity="0.35"/>
+      <text x="32" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">React</text>
+    </g>
+    <g transform="translate(316, 8)">
+      <rect width="56" height="26" rx="6" fill="#0F172A" stroke="#67E8F9" stroke-opacity="0.35"/>
+      <text x="28" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">HTML</text>
+    </g>
+    <g transform="translate(382, 8)">
+      <rect width="48" height="26" rx="6" fill="#0F172A" stroke="#67E8F9" stroke-opacity="0.35"/>
+      <text x="24" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">CSS</text>
+    </g>
+    <g transform="translate(440, 8)">
+      <rect width="56" height="26" rx="6" fill="#0F172A" stroke="#67E8F9" stroke-opacity="0.35"/>
+      <text x="28" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Vite</text>
+    </g>
+  </g>
+
+  <!-- Row 3: Backend -->
+  <g transform="translate(24, 152)">
+    <rect width="912" height="42" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="8" width="3.5" height="26" rx="1.75" fill="#0EA5E9"/>
+    <text x="18" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="0.6" fill="#94A3B8">BACKEND</text>
+    <line x1="226" y1="9" x2="226" y2="33" stroke="#1E293B"/>
+
+    <g transform="translate(242, 8)">
+      <rect width="74" height="26" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-opacity="0.4"/>
+      <text x="37" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Node.js</text>
+    </g>
+    <g transform="translate(326, 8)">
+      <rect width="74" height="26" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-opacity="0.4"/>
+      <text x="37" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Express</text>
+    </g>
+    <g transform="translate(410, 8)">
+      <rect width="88" height="26" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-opacity="0.4"/>
+      <text x="44" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">REST APIs</text>
+    </g>
+    <g transform="translate(508, 8)">
+      <rect width="48" height="26" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-opacity="0.4"/>
+      <text x="24" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">JWT</text>
+    </g>
+    <g transform="translate(566, 8)">
+      <rect width="68" height="26" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-opacity="0.4"/>
+      <text x="34" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Prisma</text>
+    </g>
+  </g>
+
+  <!-- Row 4: Databases -->
+  <g transform="translate(24, 202)">
+    <rect width="912" height="42" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="8" width="3.5" height="26" rx="1.75" fill="#10B981"/>
+    <text x="18" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="0.6" fill="#94A3B8">DATABASES</text>
+    <line x1="226" y1="9" x2="226" y2="33" stroke="#1E293B"/>
+
+    <g transform="translate(242, 8)">
+      <rect width="96" height="26" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="48" y="17" text-anchor="middle" class="mono" font-size="11" fill="#D1FAE5">PostgreSQL</text>
+    </g>
+    <g transform="translate(348, 8)">
+      <rect width="78" height="26" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="39" y="17" text-anchor="middle" class="mono" font-size="11" fill="#D1FAE5">MongoDB</text>
+    </g>
+  </g>
+
+  <!-- Row 5: AI / ML -->
+  <g transform="translate(24, 252)">
+    <rect width="912" height="42" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="8" width="3.5" height="26" rx="1.75" fill="#F59E0B"/>
+    <text x="18" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="0.6" fill="#94A3B8">AI / ML</text>
+    <line x1="226" y1="9" x2="226" y2="33" stroke="#1E293B"/>
+
+    <g transform="translate(242, 8)">
+      <rect width="128" height="26" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="64" y="17" text-anchor="middle" class="mono" font-size="11" fill="#FDE68A">LLM integration</text>
+    </g>
+    <g transform="translate(380, 8)">
+      <rect width="108" height="26" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="54" y="17" text-anchor="middle" class="mono" font-size="11" fill="#FDE68A">scikit-learn</text>
+    </g>
+    <g transform="translate(498, 8)">
+      <rect width="76" height="26" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="38" y="17" text-anchor="middle" class="mono" font-size="11" fill="#FDE68A">XGBoost</text>
+    </g>
+    <g transform="translate(584, 8)">
+      <rect width="150" height="26" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="75" y="17" text-anchor="middle" class="mono" font-size="11" fill="#FDE68A">Federated Learning</text>
+    </g>
+  </g>
+
+  <!-- Row 6: Systems / Infrastructure -->
+  <g transform="translate(24, 302)">
+    <rect width="912" height="42" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="8" width="3.5" height="26" rx="1.75" fill="#818CF8"/>
+    <text x="18" y="25" class="mono" font-size="11" font-weight="700" letter-spacing="0.4" fill="#94A3B8">SYSTEMS / INFRA</text>
+    <line x1="226" y1="9" x2="226" y2="33" stroke="#1E293B"/>
+
+    <g transform="translate(242, 8)">
+      <rect width="68" height="26" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="34" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E0E7FF">Docker</text>
+    </g>
+    <g transform="translate(320, 8)">
+      <rect width="96" height="26" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="48" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E0E7FF">Kubernetes</text>
+    </g>
+    <g transform="translate(426, 8)">
+      <rect width="50" height="26" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="25" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E0E7FF">K3s</text>
+    </g>
+    <g transform="translate(486, 8)">
+      <rect width="50" height="26" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="25" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E0E7FF">AWS</text>
+    </g>
+    <g transform="translate(546, 8)">
+      <rect width="84" height="26" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="42" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E0E7FF">RabbitMQ</text>
+    </g>
+    <g transform="translate(640, 8)">
+      <rect width="122" height="26" rx="6" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="61" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E0E7FF">GitHub Actions</text>
+    </g>
+  </g>
+
+  <!-- Row 7: Distributed / Security -->
+  <g transform="translate(24, 352)">
+    <rect width="912" height="42" rx="8" fill="#0B1220" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="8" width="3.5" height="26" rx="1.75" fill="#34D399"/>
+    <text x="18" y="25" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.2" fill="#94A3B8">DISTRIBUTED / SECURITY</text>
+    <line x1="226" y1="9" x2="226" y2="33" stroke="#1E293B"/>
+
+    <g transform="translate(242, 8)">
+      <rect width="138" height="26" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="69" y="17" text-anchor="middle" class="mono" font-size="11" fill="#D1FAE5">Hyperledger Besu</text>
+    </g>
+    <g transform="translate(390, 8)">
+      <rect width="80" height="26" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="40" y="17" text-anchor="middle" class="mono" font-size="11" fill="#D1FAE5">Solidity</text>
+    </g>
+    <g transform="translate(480, 8)">
+      <rect width="48" height="26" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="24" y="17" text-anchor="middle" class="mono" font-size="11" fill="#D1FAE5">TLS</text>
+    </g>
+    <g transform="translate(538, 8)">
+      <rect width="78" height="26" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="39" y="17" text-anchor="middle" class="mono" font-size="11" fill="#D1FAE5">AES-GCM</text>
+    </g>
+    <g transform="translate(626, 8)">
+      <rect width="196" height="26" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4"/>
+      <text x="98" y="17" text-anchor="middle" class="mono" font-size="11" fill="#D1FAE5">Post-quantum cryptography</text>
+    </g>
+  </g>
+</svg>

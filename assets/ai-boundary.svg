@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212" role="img" aria-label="Architecture diagram: Probabilistic AI Layer separated from Deterministic Product Core by an explicit verification boundary">
+  <defs>
+    <pattern id="microGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#0F172A" stroke-width="0.9"/>
+    </pattern>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes flowDash {
+        to { stroke-dashoffset: -20; }
+      }
+      .dash { stroke-dasharray: 5 5; animation: flowDash 1.5s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="208" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="3" y="3" width="954" height="206" rx="13" fill="url(#microGrid)"/>
+
+  <!-- Header bar -->
+  <text x="26" y="28" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#64748B">SYSTEMS SEPARATION MODEL</text>
+  <text x="934" y="28" text-anchor="end" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="#38BDF8">PROBABILISTIC AI · DETERMINISTIC PRODUCT LOGIC</text>
+  <line x1="24" y1="38" x2="936" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Left Zone: Probabilistic AI -->
+  <g>
+    <rect x="26" y="54" width="324" height="136" rx="10" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="44" cy="74" r="4" fill="#F59E0B"/>
+    <text x="58" y="78" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#FDE68A">PROBABILISTIC AI LAYER</text>
+    <text x="58" y="96" class="sans" font-size="11.5" fill="#94A3B8">Where ML and language models add real value</text>
+
+    <!-- 4 compact pills inside Left Zone -->
+    <rect x="42" y="114" width="136" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="110" y="132" text-anchor="middle" class="mono" font-size="11" fill="#FCD34D">EXPLAIN</text>
+
+    <rect x="192" y="114" width="142" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="263" y="132" text-anchor="middle" class="mono" font-size="11" fill="#FCD34D">GUIDE &amp; ASSIST</text>
+
+    <rect x="42" y="150" width="136" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="110" y="168" text-anchor="middle" class="mono" font-size="11" fill="#CBD5E1">EXPLORE</text>
+
+    <rect x="192" y="150" width="142" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="263" y="168" text-anchor="middle" class="mono" font-size="11" fill="#CBD5E1">SYNTHESIZE</text>
+  </g>
+
+  <!-- Wires Left -> Center -->
+  <line x1="350" y1="122" x2="394" y2="122" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.6" class="dash"/>
+  <!-- Wires Center -> Right -->
+  <line x1="566" y1="122" x2="610" y2="122" stroke="#10B981" stroke-opacity="0.8" stroke-width="1.6" class="dash"/>
+
+  <!-- Animated signal dot crossing boundary -->
+  <circle r="3.5" fill="#67E8F9" filter="url(#softGlow)">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 350 122 L 610 122"/>
+  </circle>
+
+  <!-- Center Gate: Application Contract -->
+  <g>
+    <rect x="394" y="64" width="172" height="116" rx="10" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.5"/>
+    <text x="480" y="88" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#67E8F9">BOUNDARY GATE</text>
+    <line x1="414" y1="98" x2="546" y2="98" stroke="#1E293B" stroke-width="1"/>
+    <text x="480" y="120" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#F8FAFC">EXPLICIT RULES</text>
+    <text x="480" y="140" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">Schema · Validation</text>
+    <text x="480" y="158" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">Testable Assertions</text>
+  </g>
+
+  <!-- Right Zone: Deterministic Software Core -->
+  <g>
+    <rect x="610" y="54" width="324" height="136" rx="10" fill="#0B1220" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="628" cy="74" r="4" fill="#10B981"/>
+    <text x="642" y="78" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#6EE7B7">DETERMINISTIC CORE</text>
+    <text x="642" y="96" class="sans" font-size="11.5" fill="#94A3B8">Critical state owned by verifiable code</text>
+
+    <!-- 4 compact pills inside Right Zone -->
+    <rect x="626" y="114" width="138" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="695" y="132" text-anchor="middle" class="mono" font-size="11" fill="#6EE7B7">CRITICAL STATE</text>
+
+    <rect x="776" y="114" width="142" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="847" y="132" text-anchor="middle" class="mono" font-size="11" fill="#6EE7B7">PROGRESSION</text>
+
+    <rect x="626" y="150" width="138" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="695" y="168" text-anchor="middle" class="mono" font-size="11" fill="#CBD5E1">DATA INTEGRITY</text>
+
+    <rect x="776" y="150" width="142" height="28" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="847" y="168" text-anchor="middle" class="mono" font-size="11" fill="#CBD5E1">PREDICTABILITY</text>
+  </g>
+</svg>

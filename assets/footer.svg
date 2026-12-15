@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 84" width="960" height="84" role="img" aria-label="Curious by default. Practical by design. Always building.">
+  <defs>
+    <pattern id="footGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0F172A" stroke-width="0.9"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="80" rx="12" fill="#070B14" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="3" y="3" width="954" height="78" rx="11" fill="url(#footGrid)"/>
+
+  <text x="28" y="46" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#475569">EOF // 001</text>
+  <text x="480" y="47" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" letter-spacing="0.4" fill="#CBD5E1">Curious by default. Practical by design. <tspan fill="#67E8F9">Always building.</tspan></text>
+  <text x="932" y="46" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#38BDF8">D / K</text>
+</svg>
